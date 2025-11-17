@@ -1,0 +1,19 @@
+.home-container { margin-top: 80px; }
+
+.shorts-title { color: var(--text-color); font-size: 22px; margin-bottom: 15px; }
+.shorts-container { display:flex; gap:15px; overflow-x:auto; padding-bottom:10px; margin-bottom:20px; }
+.short-card img { width:200px; height:350px; border-radius:15px; object-fit:cover; }
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 25px;
+}
+
+.thumbnail { width:100%; border-radius:12px; transition: transform 0.3s; }
+.thumbnail:hover { transform: scale(1.05); }
+
+.video-info { display:flex; gap:12px; margin-top:10px; }
+.channel-pic { width:38px; height:38px; border-radius:50%; }
+.video-title { font-size:15px; color:var(--text-color); }
+.video-meta { font-size:13px; color:gray; }

@@ -1,0 +1,6 @@
+.search-container { margin-top:80px; display:flex; flex-direction:column; gap:25px; }
+.search-card { display:flex; gap:20px; text-decoration:none; color:var(--text-color); align-items:flex-start; }
+.search-thumb { width:360px; border-radius:12px; object-fit:cover; }
+.search-card h3 { margin:0; }
+.meta2 { color:gray; font-size:14px; }
+.des2 { color:#ccc; margin-top:5px; font-size:13px; }
